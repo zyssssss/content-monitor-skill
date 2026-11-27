@@ -1,0 +1,87 @@
+{
+  "run": {
+    "keyword_cluster": "AI",
+    "sampled_at": "2026-08-07 10:00:00",
+    "coverage": {
+      "platforms": ["xiaohongshu", "bilibili"],
+      "queries": 8,
+      "accounts": 2,
+      "posts": 4,
+      "failures": 0
+      ,"time_window": "24小时"
+    }
+  },
+  "topics": [
+    {
+      "topic": "用 AI 自动生成选题",
+      "aliases": ["AI选题自动化"],
+      "demand_score": 90,
+      "fit_score": 85,
+      "supply_gap_score": 70
+    },
+    {
+      "topic": "AI 硬件盘点",
+      "demand_score": 55,
+      "fit_score": 40,
+      "supply_gap_score": 30
+    }
+  ],
+  "posts": [
+    {
+      "platform": "xiaohongshu",
+      "post_id": "x1",
+      "topic": "用 AI 自动生成选题",
+      "account_id": "mandy",
+      "account_name": "Mandy",
+      "title": "我把找选题做成了 Skill",
+      "post_url": "https://example.com/x1",
+      "is_competitor": true,
+      "source_type": "competitor_account",
+      "published_at": "2026-08-07 09:00:00",
+      "content_type": "video",
+      "snapshots": [
+        {"age_hours": 6, "engagement": 120},
+        {"age_hours": 24, "engagement": 1200}
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "post_id": "b1",
+      "topic": "AI选题自动化",
+      "account_id": "winnie",
+      "account_name": "Winnie",
+      "title": "Codex 的 10 个用法",
+      "post_url": "https://example.com/b1",
+      "is_competitor": true,
+      "source_type": "competitor_account",
+      "published_at": "2026-08-07 09:00:00",
+      "content_type": "video",
+      "snapshots": [
+        {"age_hours": 6, "engagement": 100},
+        {"age_hours": 24, "engagement": 900}
+      ],
+      "baseline": {"same_age_median": 180, "same_age_mad": 35}
+    },
+    {
+      "platform": "bilibili",
+      "post_id": "b2",
+      "topic": "AI 硬件盘点",
+      "account_id": "other",
+      "account_name": "Other",
+      "title": "AI 硬件新闻",
+      "post_url": "https://example.com/b2",
+      "is_competitor": false,
+      "source_type": "platform_hotspot",
+      "source_query": "AI",
+      "published_at": "2026-08-07 09:00:00",
+      "snapshots": [{"age_hours": 24, "engagement": 80}]
+    }
+  ],
+  "history": [
+    {"platform":"xiaohongshu","account_id":"mandy","content_type":"video","snapshots":[{"age_hours":24,"engagement":160}]},
+    {"platform":"xiaohongshu","account_id":"mandy","content_type":"video","snapshots":[{"age_hours":24,"engagement":180}]},
+    {"platform":"xiaohongshu","account_id":"mandy","content_type":"video","snapshots":[{"age_hours":24,"engagement":200}]},
+    {"platform":"xiaohongshu","account_id":"mandy","content_type":"video","snapshots":[{"age_hours":24,"engagement":220}]},
+    {"platform":"xiaohongshu","account_id":"mandy","content_type":"video","snapshots":[{"age_hours":24,"engagement":240}]}
+  ]
+}
